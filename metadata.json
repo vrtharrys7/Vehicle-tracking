@@ -1,0 +1,12 @@
+{
+  "name": "T-Sure Tracker",
+  "short_name": "T-Sure",
+  "description": "Comprehensive vehicle tracking system for managing sourcing, refurbishment, and sales workflows with QR-based status updates.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
